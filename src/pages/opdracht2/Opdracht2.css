@@ -1,0 +1,35 @@
+/* Minimal version */
+.opdracht2 {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.searchbar {
+    display: inline-flex;
+    gap: 8px;
+    margin-bottom: 30px;
+}
+
+#inputField {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 200px;
+}
+
+.searchbar button {
+    padding: 8px 16px;
+    background: #333;
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+article {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: left;
+}

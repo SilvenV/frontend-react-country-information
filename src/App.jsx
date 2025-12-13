@@ -6,13 +6,13 @@ import NavBar from "./components/navbar/NavBar.jsx";
 
 function App() {
     return (
-        <>
+        <div className="nav-padding">
             <NavBar/>
             <Routes>
                 <Route path="/opdracht1" element={<Opdracht1/>}/>
                 <Route path="/opdracht2" element={<Opdracht2/>}/>
             </Routes>
-        </>
+        </div>
     )
 }
 
