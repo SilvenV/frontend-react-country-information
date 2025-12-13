@@ -1,0 +1,42 @@
+.country-flag {
+    width: 40px;
+    height: 20px;
+    margin-right: 10px;
+}
+
+.title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.world-map {
+    max-width: 800px;
+    height: auto;
+}
+
+.country-header {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    /*border: 1px solid black;*/
+}
+
+.country-header h4 {
+    margin: 0;
+}
+
+.country-ul {
+    list-style-type: none;
+    column-count: 3;
+    column-gap: 20px;
+}
+
+.country-ul li {
+    break-inside: avoid;
+}
+
+h4 {
+    /*Leesbaarheid ivm geel op witte achtergrond*/
+    text-shadow: 1px 1px black;
+}
